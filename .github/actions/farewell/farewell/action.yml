@@ -1,0 +1,9 @@
+name: Farewell
+description: Says bye
+
+runs:
+  using: composite
+  steps:
+    - name: Say bye
+      shell: bash
+      run: echo "bye 👋"

@@ -1,0 +1,9 @@
+name: Greeter
+description: Says hi
+
+runs:
+  using: composite
+  steps:
+    - name: Say hi
+      shell: bash
+      run: echo "hi 👋"
